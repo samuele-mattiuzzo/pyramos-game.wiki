@@ -1,8 +1,9 @@
-# Requirements
+
+## Requirements
 * Python (ver. 2.7.x)
 * Pygame (ver. 1.9.1)
 
-# Installing Python
+## Installing Python
 To install Python, visit [python.org's downloads page](http://python.org/download/) and simply follow the instructions.
 
 # Installing Pygame
