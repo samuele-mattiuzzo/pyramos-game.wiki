@@ -1,4 +1,4 @@
-## Requirements
+### Requirements
 * Python (ver. 2.7.x)
 * Pygame (ver. 1.9.1)
 * PGU (ver. 0.18)
