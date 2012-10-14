@@ -3,13 +3,13 @@
 * Pygame (ver. 1.9.1)
 * PGU (ver. 0.18)
 
-## Installing Python
+### Installing Python
 To install Python, visit [python.org's downloads page](http://python.org/download/) and simply follow the instructions.
 
-## Installing Pygame
+### Installing Pygame
 To install Pygame, visit [pygame.org's downloads page](http://www.pygame.org/download.shtml) and follow the instructions.
 
-## Installing PGU
+### Installing PGU
 To install PGU (Graphical library used by Pyramos) just run python config.py from pyramos main folder, or cd into resources/dep/pgu-0.18/ and run python setup.py from there.
 
 ### NOTE:
