@@ -1,6 +1,6 @@
 ### Requirements
-* Python (ver. 2.7.x)
-* Pygame (ver. 1.9.1)
+* Python (ver. 3.7.x)
+* Pygame (ver. 1.9.4)
 * PGU (ver. 0.18)
 
 ### Installing Python
